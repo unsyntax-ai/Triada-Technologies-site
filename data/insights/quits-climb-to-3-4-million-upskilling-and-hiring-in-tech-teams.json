@@ -1,0 +1,70 @@
+{
+  "slug": "quits-climb-to-3-4-million-upskilling-and-hiring-in-tech-teams",
+  "title": "Quits Climb to 3.4 Million: Upskilling and Hiring in Tech Teams",
+  "description": "With quits reaching 3.4 million, tech professionals and employers must focus on upskilling, cloud architecture, and flexible IT staffing models.",
+  "tag": "Careers",
+  "summary": "As national resignations climb to 3.4 million, technology employers and professionals are rethinking career progression, upskilling, and flexible staffing arrangements for the upcoming year.",
+  "palette": "navy",
+  "published": "2026-11-24",
+  "updated": "2026-11-24",
+  "has_art": true,
+  "topic": "software engineer analyzing data screens",
+  "art": {
+    "motif": "blocks",
+    "params": {
+      "layers": 4
+    },
+    "tint": "sky"
+  },
+  "sections": [
+    {
+      "heading": "Labor Turnover Points to Fresh Career Mobility",
+      "paragraphs": [
+        "The latest figures from the Bureau of Labor Statistics for September 2026 reveal meaningful movement across the United States workforce. Total voluntary resignations climbed to 3.4 million, representing an annual rise of 375,000 departures. At the same time, national job openings held steady at approximately 7.5 million, with an opening rate of 4.5 percent, and layoffs stayed subdued at 1.6 million. Hires registered at 5.4 million against 5.3 million separations across the broader economy.",
+        "For information technology professionals, these turnover dynamics indicate that workers are growing more confident about seeking better opportunities. Rather than staying locked in legacy positions, technologists in software, cloud, and cybersecurity are evaluating next steps. The upward momentum in resignations shows an evolving labor market where skilled specialists are actively exploring both direct-hire vacancies and flexible contract assignments to advance their careers."
+      ]
+    },
+    {
+      "heading": "The Senior Shift and In-Demand Technical Skills",
+      "paragraphs": [
+        "While overall job availability remains substantial, securing the right engineering talent presents distinct challenges. Industry research indicates that while software development job postings in the United States sit 24 percent lower than pre-pandemic benchmarks, an overwhelming 87.5 percent of technology managers report that hiring engineers remains difficult or very difficult.",
+        "This friction is driven by changing technical expectations. Automation and artificial intelligence tools have absorbed many basic coding duties, causing postings for junior engineers to drop by 64 percent. In contrast, demand for senior and lead personnel rose by 11 percent, accounting for 43 percent of developer hiring. Mid-level listings saw a 13 percent drop as expectations shifted toward system integration, artificial intelligence orchestration, and cloud infrastructure management. Tech teams now prioritize professionals who can evaluate security vulnerabilities, conduct architecture reviews, supervise artificial intelligence workflows, and grasp broader commercial objectives. Job seekers targeting career progression in data, networking, or software must focus on mastering these advanced capabilities."
+      ]
+    },
+    {
+      "heading": "Practical Workforce Planning for Employers",
+      "paragraphs": [
+        "With senior talent at a premium, organizations must modernize their recruitment playbooks. Traditional hiring frameworks that depend on rigid checklists often disqualify viable applicants. Overly narrow job criteria can inadvertently exclude skilled candidates, such as transitioning military veterans whose operational, communication, and technical backgrounds align with critical enterprise needs.",
+        "To bridge this gap, hiring leaders should explore contract and contract-to-hire engagements. Contract-to-hire models provide organizations the opportunity to evaluate hands-on problem-solving, domain knowledge, and tool adoption before making long-term commitments. Temporary staffing arrangements also help technology teams maintain velocity on major infrastructure or cybersecurity initiatives without waiting months for direct-hire matches. Furthermore, employers who invest in structured internal upskilling and pair recruitment staff with technical mentors can unlock hidden potential within existing IT support, network, and development ranks."
+      ]
+    },
+    {
+      "heading": "Strategic Advice for IT Candidates",
+      "paragraphs": [
+        "For technologists mapping out career moves for the coming year, upskilling represents the single greatest differentiator. Simply knowing a programming syntax or basic administration workflow is no longer enough. Candidates must showcase practical expertise with cloud platforms, automated tooling, and artificial intelligence integration across real-world workflows.",
+        "Professionals should tailor their resumes to highlight end-to-end project ownership, domain expertise in specific sectors like health care or finance, and proven problem-solving abilities. Considering contract or temporary IT engagements can also serve as an effective springboard, allowing workers to build portfolio experience with modern tech stacks while broadening their industry network. By aligning individual capabilities with organizational demand for architecture, security, and systems oversight, candidates can confidently navigate the current hiring landscape."
+      ]
+    }
+  ],
+  "takeaways": [
+    "Voluntary quits reached 3.4 million in September 2026, signaling rising mobility for tech talent.",
+    "Senior developer demand rose 11 percent as companies prioritize AI orchestration, cloud, and security oversight.",
+    "Contract-to-hire and flexible staffing give employers agility while offering candidates valuable portfolio experience."
+  ],
+  "sources": [
+    {
+      "title": "Job Openings and Labor Turnover Summary - 2026 M09 Results",
+      "url": "https://www.bls.gov/news.release/jolts.nr0.htm"
+    },
+    {
+      "title": "Is AI really reshaping the developer market? - Stack Overflow",
+      "url": "https://stackoverflow.blog/2026/10/22/is-ai-really-reshaping-the-developer-market/"
+    },
+    {
+      "title": "At RIS, Veterans and Recruiters Confront the Hiring Gap | ERE",
+      "url": "https://www.ere.net/articles/at-ris-veterans-and-recruiters-confront-the-hiring-gap"
+    }
+  ],
+  "angle": "career moves and upskilling for the year ahead",
+  "primary_source": "https://www.bls.gov/news.release/jolts.nr0.htm"
+}
