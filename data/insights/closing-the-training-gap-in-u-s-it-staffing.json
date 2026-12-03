@@ -1,0 +1,53 @@
+{
+  "slug": "closing-the-training-gap-in-u-s-it-staffing",
+  "title": "Closing the Training Gap in U.S. IT Staffing",
+  "description": "Discover how U.S. IT staffing trends reveal a training gap in high AI exposure roles and what employers and candidates must do to adapt.",
+  "tag": "Skills in demand",
+  "summary": "Recent data shows that while overall job postings mentioning training have doubled, tech roles face a distinct disadvantage.",
+  "palette": "teal",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "has_art": true,
+  "topic": "IT professionals reviewing code and training data",
+  "art": {
+    "motif": "bridge",
+    "params": {},
+    "tint": "sky"
+  },
+  "sections": [
+    {
+      "heading": "The Shifting Landscape of IT Training in the United States",
+      "paragraphs": [
+        "In the fast moving technology sector across the United States, workforce planning requires constant adaptation. Recent joint research from Indeed Hiring Lab and the World Economic Forum highlights a major shift in how employers advertise professional development. Across the broader economy, the share of job postings mentioning on-the-job training has more than doubled since 2018. Back then, roughly 3.2 percent of postings featured paid or on-the-job training. By the middle of 2026, that figure climbed to approximately 8.0 percent after reaching a peak near 8.4 percent in 2024.",
+        "However, this positive trend in workforce investment does not extend evenly across all sectors. While service-facing and lower-skill categories frequently advertise training opportunities, technology positions tell a different story. In sectors like security and public safety, roughly 31 percent of job postings mention training. Personal care, home health, driving, and installation roles also post high figures. By contrast, information and technology services postings sit near just 1 percent."
+      ]
+    },
+    {
+      "heading": "AI Exposure and the Paradox of IT Skill Development",
+      "paragraphs": [
+        "For specialized technology teams focused on software development, data and analytics, and network infrastructure, finding roles that offer structured on-the-job learning remains a challenge. The research categorizes occupations by their exposure to artificial intelligence, measuring the share of tasks likely to undergo hybrid or full transformation due to AI tools. Interestingly, jobs with the highest AI exposure consistently mention training in only about 4 percent of postings. Medium-exposure roles feature training in about 7.5 percent of listings, while low-exposure occupations see roughly 10 percent.",
+        "This dynamic creates a significant hurdle for workforce planning. Occupations with heavy AI exposure are precisely the areas where workers must adapt the fastest. Yet these exact software, cloud, and data roles are least likely to feature advertised training support from employers. Global employer surveys from the World Economic Forum indicate that leaders expect 14 workers out of a representative group of 100 to lack necessary upskilling by 2032, up from 11 previously. Furthermore, more than half of employers note it takes at least six months for training investments to yield returns."
+      ]
+    },
+    {
+      "heading": "Strategic Guidance for Employers and IT Professionals",
+      "paragraphs": [
+        "For hiring managers planning contract, contract-to-hire, and direct-hire technology teams, this gap offers a clear call to action. Relying entirely on candidates who arrive with pre-packaged skill sets can severely limit talent acquisition in a competitive market. Organizations that incorporate explicit upskilling programs into their permanent and temporary IT staffing models will stand out to top-tier talent. Whether filling cybersecurity, network administration, or IT support roles, bridging the internal training deficit helps secure reliable professionals.",
+        "For IT job seekers planning their next career move, taking initiative is essential. Because standard job listings in software, cloud, and data engineering rarely advertise robust internal training, professionals must pursue external certifications and continuous learning independently. Candidates who proactively build their capabilities make themselves invaluable assets for direct-hire roles and high-demand contract assignments across the nation."
+      ]
+    }
+  ],
+  "takeaways": [
+    "Postings offering training have doubled since 2018, but tech roles lag near 1 percent.",
+    "Roles with high AI exposure are the least likely to advertise training support.",
+    "Employers and candidates must proactively bridge the emerging skills gap."
+  ],
+  "sources": [
+    {
+      "title": "Indeed Hiring Lab and the World Economic Forum: Employers Are Offering More Training, but Not for Those Who May Need It Most - Indeed Hiring Lab",
+      "url": "https://hiringlab.indeed.com/2026/12/02/world-economic-forum-future-of-jobs/"
+    }
+  ],
+  "angle": "which skills employers are asking for and how to build them",
+  "primary_source": "https://hiringlab.indeed.com/2026/12/02/world-economic-forum-future-of-jobs/"
+}

@@ -13,6 +13,7 @@
 
 ## Insights
 
+- [Closing the Training Gap in U.S. IT Staffing](https://triadatechnologies.com/insight-closing-the-training-gap-in-u-s-it-staffing.html): Recent data shows that while overall job postings mentioning training have doubled, tech roles face a distinct disadvantage. (2026-12-03)
 - [May 2025 OEWS Release: Workforce Planning for IT Leaders](https://triadatechnologies.com/insight-may-2025-oews-release-workforce-planning-for-it-leaders.html): The U.S. Bureau of Labor Statistics released its May 2025 OEWS data, giving employers fresh benchmark details to build high-performing technology teams across the United States. (2026-12-01)
 - [Navigating IT Compensation Trends and OEWS Data](https://triadatechnologies.com/insight-navigating-it-compensation-trends-and-oews-data.html): Analyzing official wage statistics helps employers and IT professionals navigate compensation shifts across network administration and programming roles. (2026-11-30)
 - [May 2025 OEWS Data Release: How Tech Candidates Can Stand Out](https://triadatechnologies.com/insight-may-2025-oews-data-release-how-tech-candidates-can-stand-out.html): The Bureau of Labor Statistics released updated May 2025 OEWS data tables on May 15, 2026. Learn how tech candidates can leverage these occupational insights to stand out in contract and direct-hire roles. (2026-11-26)
