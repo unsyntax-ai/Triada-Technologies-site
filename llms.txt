@@ -13,6 +13,7 @@
 
 ## Insights
 
+- [Fighting Candidate Fraud and Restoring Trust in AI-Era IT Staffing](https://triadatechnologies.com/insight-fighting-candidate-fraud-and-restoring-trust-in-ai-era-it-staffing.html): Artificial intelligence is making candidate fraud cheaper and harder to detect in remote IT hiring. Staffing partners and hiring managers must combine automated verification tools with recruiter expertise to protect technology teams. (2026-12-07)
 - [Closing the Training Gap in U.S. IT Staffing](https://triadatechnologies.com/insight-closing-the-training-gap-in-u-s-it-staffing.html): Recent data shows that while overall job postings mentioning training have doubled, tech roles face a distinct disadvantage. (2026-12-03)
 - [May 2025 OEWS Release: Workforce Planning for IT Leaders](https://triadatechnologies.com/insight-may-2025-oews-release-workforce-planning-for-it-leaders.html): The U.S. Bureau of Labor Statistics released its May 2025 OEWS data, giving employers fresh benchmark details to build high-performing technology teams across the United States. (2026-12-01)
 - [Navigating IT Compensation Trends and OEWS Data](https://triadatechnologies.com/insight-navigating-it-compensation-trends-and-oews-data.html): Analyzing official wage statistics helps employers and IT professionals navigate compensation shifts across network administration and programming roles. (2026-11-30)
