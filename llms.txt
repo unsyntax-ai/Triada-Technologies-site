@@ -13,6 +13,7 @@
 
 ## Insights
 
+- [May 2026 OEWS Tables: Planning IT Career Moves and Upskilling](https://triadatechnologies.com/insight-may-2026-oews-tables-planning-it-career-moves-and-upskilling.html): Recent updates to federal employment tables and corporate restructuring trends highlight why versatility and upskilling are essential for technical careers in the year ahead. (2026-12-09)
 - [Using May 2025 OEWS Data for Flexible Tech Hiring](https://triadatechnologies.com/insight-using-may-2025-oews-data-for-flexible-tech-hiring.html): The Bureau of Labor Statistics updated OEWS data tables through May 2025, providing essential benchmarks for employers and candidates planning contract or temporary tech roles. (2026-12-08)
 - [Fighting Candidate Fraud and Restoring Trust in AI-Era IT Staffing](https://triadatechnologies.com/insight-fighting-candidate-fraud-and-restoring-trust-in-ai-era-it-staffing.html): Artificial intelligence is making candidate fraud cheaper and harder to detect in remote IT hiring. Staffing partners and hiring managers must combine automated verification tools with recruiter expertise to protect technology teams. (2026-12-07)
 - [Closing the Training Gap in U.S. IT Staffing](https://triadatechnologies.com/insight-closing-the-training-gap-in-u-s-it-staffing.html): Recent data shows that while overall job postings mentioning training have doubled, tech roles face a distinct disadvantage. (2026-12-03)
