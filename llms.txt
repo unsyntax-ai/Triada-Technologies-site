@@ -13,6 +13,7 @@
 
 ## Insights
 
+- [JPMorgan Chase Shift to Judgment Over Code Reshapes IT Contracting](https://triadatechnologies.com/insight-jpmorgan-chase-shift-to-judgment-over-code-reshapes-it-contracting.html): Engineering leadership is shifting focus from manual code writing to high-level judgment and workflow design. Here is how that change alters contract and contract-to-hire talent evaluation. (2026-12-10)
 - [May 2026 OEWS Tables: Planning IT Career Moves and Upskilling](https://triadatechnologies.com/insight-may-2026-oews-tables-planning-it-career-moves-and-upskilling.html): Recent updates to federal employment tables and corporate restructuring trends highlight why versatility and upskilling are essential for technical careers in the year ahead. (2026-12-09)
 - [Using May 2025 OEWS Data for Flexible Tech Hiring](https://triadatechnologies.com/insight-using-may-2025-oews-data-for-flexible-tech-hiring.html): The Bureau of Labor Statistics updated OEWS data tables through May 2025, providing essential benchmarks for employers and candidates planning contract or temporary tech roles. (2026-12-08)
 - [Fighting Candidate Fraud and Restoring Trust in AI-Era IT Staffing](https://triadatechnologies.com/insight-fighting-candidate-fraud-and-restoring-trust-in-ai-era-it-staffing.html): Artificial intelligence is making candidate fraud cheaper and harder to detect in remote IT hiring. Staffing partners and hiring managers must combine automated verification tools with recruiter expertise to protect technology teams. (2026-12-07)

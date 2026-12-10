@@ -59,6 +59,10 @@
   "date": "2026-11-19",
   "hash": "405f198017ab17798bf10cbf9ade043e677e9795"
  },
+ "insight-jpmorgan-chase-shift-to-judgment-over-code-reshapes-it-contracting.html": {
+  "date": "2026-12-10",
+  "hash": "a83d6d2d3b553e3bdfa4d91df2705f4098399db6"
+ },
  "insight-managing-staffing-for-109-470-tech-median-pay-and-role-growth.html": {
   "date": "2026-11-18",
   "hash": "dfa67a619462bc5e1f50de1b0a65bc6aaf782382"
@@ -164,8 +168,8 @@
   "hash": "46a67086656777bf288645b5cd1d5bba3dc93afb"
  },
  "insights.html": {
-  "date": "2026-12-09",
-  "hash": "75f402098de20cc90a036085595be9c8b55c1ae9"
+  "date": "2026-12-10",
+  "hash": "863844b115fa93eb8fd340f268ac7aaa0feb1565"
  },
  "jobs.html": {
   "date": "2026-11-18",

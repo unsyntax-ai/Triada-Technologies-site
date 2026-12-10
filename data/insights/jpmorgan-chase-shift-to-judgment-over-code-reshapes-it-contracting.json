@@ -1,0 +1,59 @@
+{
+  "slug": "jpmorgan-chase-shift-to-judgment-over-code-reshapes-it-contracting",
+  "title": "JPMorgan Chase Shift to Judgment Over Code Reshapes IT Contracting",
+  "description": "As tech leaders prioritize judgment over raw code, contract and contract-to-hire hiring models adapt to evaluate systems thinking and business acumen.",
+  "tag": "Hiring trends",
+  "summary": "Engineering leadership is shifting focus from manual code writing to high-level judgment and workflow design. Here is how that change alters contract and contract-to-hire talent evaluation.",
+  "palette": "navy",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "has_art": true,
+  "topic": "engineers reviewing cloud architecture workflows",
+  "art": {
+    "motif": "chip",
+    "params": {},
+    "tint": "sky"
+  },
+  "sections": [
+    {
+      "heading": "A New Baseline for Technical Talent",
+      "paragraphs": [
+        "Software engineering leadership is undergoing a fundamental recalibration. At JPMorgan Chase, consumer and community banking chief information officer Gill Haus emphasized that the financial institution prioritizes business acumen and system problem-solving over raw programming skills. With automated platforms and agentic technologies like Claude Code generating software faster than anticipated, the premium has shifted decisively toward professionals who understand what needs to be built and why it matters.",
+        "This perspective turns attention away from isolated tasks and toward the health of the entire operating architecture. Modern financial institutions and technology organizations across the United States must ensure workflows remain secure, verified, and strictly controlled. Because agentic tools both accelerate code creation and help teams rapidly discover security vulnerabilities, the primary friction in engineering is no longer typing syntax. Instead, delivery slows down around testing, coordination, and production deployment. Addressing these friction points requires individuals who can evaluate end-to-end workflows, question existing processes, and apply disciplined judgment to technical decisions."
+      ]
+    },
+    {
+      "heading": "Rethinking the Contract and Contract-to-Hire Pipeline",
+      "paragraphs": [
+        "For the technology staffing sector, this managerial shift directly transforms contract and contract-to-hire hiring strategies. Historically, many organizations engaged contingent software developers to chew through backlog tickets, complete repetitive programming tasks, or handle tedious data wrangling assignments. As machine learning utilities automate these routine tasks, the traditional justification for short-term coding labor is eroding.",
+        "In response, modern contract roles increasingly demand high-level systems thinking and operational judgment from day one. When companies bring in contract specialists, they need professionals who can evaluate the full system rather than optimize an isolated step. Moreover, as organizations seek to keep technical teams small and agile to maximize output, every contractor must function with high autonomy, systems awareness, and proactive risk management.",
+        "The contract-to-hire model provides an indispensable evaluation strategy in this new environment. Verifying whether an engineer exercises sound judgment, identifies process bloat, and properly governs automated tools is difficult through standard technical screenings alone. By engaging professionals through contract-to-hire arrangements, hiring managers can observe how candidates direct AI tools, safeguard production controls, and collaborate with business partners before making long-term direct-hire commitments."
+      ]
+    },
+    {
+      "heading": "Practical Guidance for Hiring Managers and IT Candidates",
+      "paragraphs": [
+        "Navigating this structural change requires targeted adjustments from both IT hiring managers and technical candidates seeking flexible or permanent roles.",
+        "For employers and hiring managers: Modernize technical screening for contract and contract-to-hire positions. Instead of testing syntax recall or puzzle solving, challenge candidates with realistic system design scenarios, vulnerability mitigation problems, and workflow evaluations. Ask applicants how they would identify unnecessary steps in a project or how they oversee autonomous tools safely. In line with lessons from lean leadership models, avoid overly large project teams and cumbersome meeting schedules. Use flexible contracting to bring in specialized problem-solvers who can streamline deployments without introducing organizational overhead.",
+        "For technology job seekers and contractors: Position yourself as a strategic problem-solver rather than just an implementation coder. While fluency with modern development tools and agentic platforms is expected, your primary value proposition is your judgment and business alignment. Highlight past experience where you improved workflow security, coordinated automated testing, or designed reliable systems. Demonstrating an ability to see the broader ecosystem and make prudent technical decisions will keep you in high demand for contract, direct-hire, and hybrid roles across the country."
+      ]
+    }
+  ],
+  "takeaways": [
+    "Technical hiring is moving away from manual coding toward architecture design, security control, and operational judgment.",
+    "Contract and contract-to-hire arrangements allow organizations to evaluate how well engineers steer automated tools within complex workflows.",
+    "Candidates increase their market value by demonstrating systems thinking and business context rather than relying solely on language syntax."
+  ],
+  "sources": [
+    {
+      "title": "JPMorgan Chase CIO on why judgment beats coding skills",
+      "url": "https://www.informationweek.com/responsible-ai/jpmorgan-chase-cio-on-why-judgment-beats-coding-skills"
+    },
+    {
+      "title": "15-1221.00 - Computer and Information Research Scientists",
+      "url": "https://www.onetonline.org/link/summary/15-1221.00"
+    }
+  ],
+  "angle": "what this means for contract and contract-to-hire hiring",
+  "primary_source": "https://www.informationweek.com/responsible-ai/jpmorgan-chase-cio-on-why-judgment-beats-coding-skills"
+}
