@@ -13,6 +13,7 @@
 
 ## Insights
 
+- [May 2025 OEWS Release Defines U.S. IT Pay Benchmarks](https://triadatechnologies.com/insight-may-2025-oews-release-defines-u-s-it-pay-benchmarks.html): The latest May 2025 OEWS wage release provides crucial benchmarks for structuring IT compensation in a changing market. Aligning direct-hire and contract pay with technical skills and employee well-being is key to building resilient tech teams. (2026-12-15)
 - [Using May 2026 OEWS Benchmarks to Advance in Tech](https://triadatechnologies.com/insight-using-may-2026-oews-benchmarks-to-advance-in-tech.html): As government wage data updates and hiring concentrates in infrastructure and AI delivery, tech professionals can stand out by targeting technical track advancement and multi-system impact. (2026-12-14)
 - [JPMorgan Chase Shift to Judgment Over Code Reshapes IT Contracting](https://triadatechnologies.com/insight-jpmorgan-chase-shift-to-judgment-over-code-reshapes-it-contracting.html): Engineering leadership is shifting focus from manual code writing to high-level judgment and workflow design. Here is how that change alters contract and contract-to-hire talent evaluation. (2026-12-10)
 - [May 2026 OEWS Tables: Planning IT Career Moves and Upskilling](https://triadatechnologies.com/insight-may-2026-oews-tables-planning-it-career-moves-and-upskilling.html): Recent updates to federal employment tables and corporate restructuring trends highlight why versatility and upskilling are essential for technical careers in the year ahead. (2026-12-09)
