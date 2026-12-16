@@ -159,6 +159,10 @@
   "date": "2026-11-18",
   "hash": "259ebff8952615306708b4c42227ca41836d13bc"
  },
+ "insight-updated-may-2026-oews-tables-guide-tech-workforce-planning.html": {
+  "date": "2026-12-16",
+  "hash": "0ba13478e6db0afc73148497a43e558e6a81d0bd"
+ },
  "insight-using-may-2025-oews-data-for-flexible-tech-hiring.html": {
   "date": "2026-12-08",
   "hash": "8691968380bd2312caae019b66d5681a170ed047"
@@ -176,8 +180,8 @@
   "hash": "d6fd30a1095da7912a3c4c7fb2abda2935fa93ee"
  },
  "insights.html": {
-  "date": "2026-12-15",
-  "hash": "df84485d53f33749e30e501ac770a9eef2d8560a"
+  "date": "2026-12-16",
+  "hash": "f464e96e993ab33089a1a96bedaa5ccc2d69dfa0"
  },
  "jobs.html": {
   "date": "2026-11-18",
