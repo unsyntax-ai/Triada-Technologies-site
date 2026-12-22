@@ -13,6 +13,7 @@
 
 ## Insights
 
+- [Understanding October 2026 Labor Trends in U.S. IT Staffing](https://triadatechnologies.com/insight-understanding-october-2026-labor-trends-in-u-s-it-staffing.html): Recent labor data reveals stable job openings and hiring rates alongside sector-specific shifts, guiding how IT employers and professionals approach contract and direct-hire work. (2026-12-22)
 - [November 2026 Jobs Data: AI Skills Shape a Flat IT Market](https://triadatechnologies.com/insight-november-2026-jobs-data-ai-skills-shape-a-flat-it-market.html): With November 2026 nonfarm payrolls holding flat and unemployment at 4.0 percent, tech employers are prioritizing contract staffing and AI-driven skills over broad headcount additions. (2026-12-21)
 - [OEWS Tables Updated May 15, 2026: In-Demand Tech and AI Skills](https://triadatechnologies.com/insight-oews-tables-updated-may-15-2026-in-demand-tech-and-ai-skills.html): With the BLS OEWS tables updated on May 15, 2026, technology employers are seeking candidates who pair technical proficiencies with multi-agent governance and audit trail design. Learn how IT professionals and hiring managers can navigate contract and direct-hire demands. (2026-12-17)
 - [Updated May 2026 OEWS Tables Guide Tech Workforce Planning](https://triadatechnologies.com/insight-updated-may-2026-oews-tables-guide-tech-workforce-planning.html): The updated Occupational Employment and Wage Statistics tables provide tech leaders with critical geographic and industry data to structure resilient engineering teams. (2026-12-16)
