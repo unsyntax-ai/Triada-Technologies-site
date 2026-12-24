@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 485 300" role="img" aria-label="A bar chart with a trend line"><defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#DDD7F3"/></pattern></defs><rect width="485" height="300" fill="#F0EDFB"/><rect width="485" height="300" fill="url(#dots)"/><rect x="101.5" y="228" width="282" height="4" rx="2" fill="#DDD7F3"/>
+<rect x="117.5" y="157.4" width="36" height="70.6" rx="8" fill="#FFFFFF"/>
+<rect x="171" y="144" width="36" height="84" rx="8" fill="#FFFFFF"/>
+<rect x="224.5" y="122.2" width="36" height="105.8" rx="8" fill="#FFFFFF"/>
+<rect x="278" y="97" width="36" height="131" rx="8" fill="#FFFFFF"/>
+<rect x="331.5" y="80.2" width="36" height="147.8" rx="8" fill="#14B8A6"/>
+<polyline points="135.5,137.4 189,124 242.5,102.2 296,77 349.5,60.2" fill="none" stroke="#1E3A8A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="135.5" cy="137.4" r="5" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3"/>
+<circle cx="189" cy="124" r="5" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3"/>
+<circle cx="242.5" cy="102.2" r="5" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3"/>
+<circle cx="296" cy="77" r="5" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3"/>
+<circle cx="349.5" cy="60.2" r="8" fill="#FF6A00"/></svg>

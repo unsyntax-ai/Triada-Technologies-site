@@ -13,6 +13,7 @@
 
 ## Insights
 
+- [ASA Research Tracks 3Q2026 Staffing Expansion for IT Hiring](https://triadatechnologies.com/insight-asa-research-tracks-3q2026-staffing-expansion-for-it-hiring.html): New American Staffing Association research shows staffing industry expansion in 3Q2026, offering valuable guidance for contract and direct-hire tech workforce planning. Combining ASA industry benchmarks with BLS labor statistics helps hiring managers and IT candidates navigate evolving staffing demands. (2026-12-24)
 - [AI Growth and Upskilling in U.S. IT Staffing](https://triadatechnologies.com/insight-ai-growth-and-upskilling-in-u-s-it-staffing.html): AI adoption is expanding across the U.S. technology workforce, but uneven training and emerging security threats require proactive planning for IT staffing. (2026-12-23)
 - [Understanding October 2026 Labor Trends in U.S. IT Staffing](https://triadatechnologies.com/insight-understanding-october-2026-labor-trends-in-u-s-it-staffing.html): Recent labor data reveals stable job openings and hiring rates alongside sector-specific shifts, guiding how IT employers and professionals approach contract and direct-hire work. (2026-12-22)
 - [November 2026 Jobs Data: AI Skills Shape a Flat IT Market](https://triadatechnologies.com/insight-november-2026-jobs-data-ai-skills-shape-a-flat-it-market.html): With November 2026 nonfarm payrolls holding flat and unemployment at 4.0 percent, tech employers are prioritizing contract staffing and AI-driven skills over broad headcount additions. (2026-12-21)
